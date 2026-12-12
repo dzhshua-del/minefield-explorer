@@ -17,12 +17,15 @@ Features
 
 ● Configurable Board Parameters: Easily tailor grid dimensions (rows and
 columns) and mine density to scale challenge levels from beginner to expert.
+
 ● Deterministic Logic Separation: Core game-state rules, neighbor calculations,
 and mine allocations are isolated in Python (mine_engine.py), ensuring clean
 boundaries between game mechanics and UI rendering.
+
 ● Responsive Visual Feedback: Real-time cell reveal animations, interactive
 flagging states, mine indicators, and dynamic win/loss dialogs handled
 smoothly via the client layer.
+
 ● Lightweight Footprint: Built entirely with standard vanilla web technologies and
 vanilla Python—no heavy frameworks or external dependencies required.
 
