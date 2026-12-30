@@ -3,7 +3,6 @@
 Interactive web-based Minesweeper application combining a Python logic engine with
 a modern browser frontend.
 
-
 Overview
 
 minefield-explorer is a modular implementation of the classic Minesweeper puzzle
