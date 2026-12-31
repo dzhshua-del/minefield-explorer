@@ -103,6 +103,7 @@ accidentally detonated while marked.
 detonating any mines to win the game.
 
 
+
 License
 
 This project is open-source and maintained under the GitHub repository dzhshua-
